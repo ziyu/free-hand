@@ -1,6 +1,16 @@
 # Free Hand development
 
-Free Hand is a local-first macOS application, not Third Hand or UserBox.
+Free Hand is a local-first macOS application, not Third Hand or UserBox. The rules below are the
+Mac app's. `linux/` is a separate program for Hyprland with its own README.md; there:
+
+- Run `python3 -m unittest discover -s tests` in `linux/`, or `nix build`.
+- STOP must always win: nothing may delay it, catch it or let the AI reach its button or keys.
+- Every action goes through the confirm policy (`safety.py`). Never read, list or fill password fields.
+- No cloud model or API key: a model that is not on this computer is refused.
+- Keep nothing of a run by default: no task, screen or typed text.
+- Say plainly what was only tested with fakes.
+
+## The Mac app
 
 - Read README.md and docs/ARCHITECTURE.md before changing the runtime.
 - Run `swift test` and `uv run --project engine --extra dev pytest engine/tests`.

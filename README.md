@@ -38,7 +38,8 @@ checkpoint entirely on your Apple Silicon Mac.
 | Diagnostics | Native `--doctor`, engine doctor, real-inference smoke tests |
 | Accessibility detection | Same-process trust, external read and input preflight; explicit refresh/connect and identity details |
 | Safe practice app | Disposable native Playground, no network or personal data |
-| Windows/Linux, isolated background desktop, writing generation | **Not supported** |
+| Linux (Hyprland) | A separate, experimental version: [`linux/`](linux/README.md) |
+| Windows, isolated background desktop, writing generation | **Not supported** |
 
 This is an initial developer release, not a universal autonomous computer-use agent.
 The small decision model chooses from observed options; it does not generate

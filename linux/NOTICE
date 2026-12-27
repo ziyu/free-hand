@@ -1,0 +1,20 @@
+Free Hand on Linux, the linux/ folder, by Boing-Git (github.com/Boing-Git/free-hand)
+
+It includes code ported to Python and Linux from Free Hand:
+https://github.com/ziyu/free-hand
+Source revision: 1e145a2
+Copyright (c) 2026 Free Hand contributors
+MIT licence: ThirdParty/free-hand.LICENSE
+
+Ported parts: the exact commands (freehand/literal.py, from LiteralCommand.swift and
+TextExtractor.swift), reading and using an app's controls (freehand/controls.py, from
+AXTreeWalker.swift, TextFieldFocus.swift and TaskRunner.swift) and the words on a button that ask
+first (freehand/safety.py, from SafetyPolicy.swift).
+
+Free Hand's control of native apps is itself adapted from Third Hand:
+https://github.com/shhivv/third-hand
+Copyright (c) 2026 Shiv Shanmugam
+MIT licence: ThirdParty/third-hand.LICENSE
+
+This is not an official release of either project. Free Hand's Laya model and Apple Vision are not
+included: they run on a Mac only.

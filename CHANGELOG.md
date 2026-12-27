@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — Linux (Hyprland), experimental
+
+- Added `linux/`, a separate version for Hyprland: Free Hand's exact commands and its control of
+  apps by name on Linux's accessibility bus, joined with a local vision model that sees the screen,
+  its own cursor and a STOP it can't reach. No cloud model or API key. The Mac app is unchanged.
+- Added `flake.nix`: the Linux package and its NixOS module.
+
 ## Unreleased — installation guard (no app binary update)
 
 - Stop identity-changing ad-hoc installs before replacing the user's current app;

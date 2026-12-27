@@ -17,3 +17,4 @@ __pycache__/
 models/
 test-results/
 engine/*.egg-info/
+result

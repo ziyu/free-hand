@@ -39,3 +39,6 @@ Free Hand's MIT license does not relicense model weights or other dependencies.
 
 All other dependencies retain their respective licenses. Exact Python versions
 and integrity hashes are recorded in engine/uv.lock.
+
+linux/ is a version for Linux by Boing-Git. What it ports from Free Hand and Third
+Hand is listed in linux/NOTICE.
